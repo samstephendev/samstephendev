@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Sam Stephen — Cloud & Cyber Security · Web Developer" />
+  <img src="assets/banner.svg" width="800" alt="Sam Stephen — Cloud & Cyber Security · Web Developer" />
 </p>
 
 <p align="center">
@@ -19,24 +19,29 @@ Alongside my studies I build production websites and web applications, from PHP 
 ## Focus areas
 
 <p align="center">
-  <img src="assets/focus.svg" width="100%" alt="Security Operations: SOC monitoring, SIEM, log analysis, Linux hardening. Cloud & Automation: AWS, Docker, Python. Web Engineering: PHP/MySQL, React/TypeScript, static sites." />
+  <img src="assets/focus-security.svg" width="256" alt="Security Operations: SOC monitoring and alert triage, SIEM tooling and log analysis, Linux hardening" />
+  <img src="assets/focus-cloud.svg" width="256" alt="Cloud and Automation: AWS fundamentals, Docker and containerised deploys, Python automation scripts" />
+  <img src="assets/focus-web.svg" width="256" alt="Web Engineering: PHP and MySQL e-commerce, React, TypeScript and Tailwind, fast dependency-free sites" />
 </p>
 
 ## Technical skills
 
 <p align="center">
-  <img src="assets/skills.svg" width="100%" alt="Security: SOC monitoring, SIEM, alert triage, log analysis, Linux hardening. Cloud & DevOps: AWS, Docker, Linux, Bash, Render, Git. Languages: Python, PHP, JavaScript, TypeScript, SQL. Web: HTML5, CSS3, React, Tailwind CSS, Vite, MySQL." />
+  <img src="assets/skills-security.svg" width="400" alt="Security: SOC Monitoring, SIEM, Alert Triage, Log Analysis, Linux Hardening" />
+  <img src="assets/skills-cloud-devops.svg" width="400" alt="Cloud and DevOps: AWS, Docker, Linux, Bash, Render, Git" />
+  <img src="assets/skills-languages.svg" width="400" alt="Languages: Python, PHP, JavaScript, TypeScript, SQL" />
+  <img src="assets/skills-web.svg" width="400" alt="Web: HTML5, CSS3, React, Tailwind CSS, Vite, MySQL" />
 </p>
 
 ## Selected projects
 
 <p align="center">
-  <a href="https://github.com/samstephendev/Rival-Society"><img src="assets/projects/rival-society.svg" width="49%" alt="Rival Society — streetwear e-commerce (PHP, MySQL, Razorpay)" /></a>
-  <a href="https://heramba-fashion.onrender.com"><img src="assets/projects/heramba.svg" width="49%" alt="Heramba Fashion — kidswear e-commerce (PHP 8, MySQL, Docker)" /></a>
-  <a href="https://github.com/samstephendev/Vibhavam"><img src="assets/projects/vaibhavam.svg" width="49%" alt="Vaibhavam — event management platform (React, TypeScript)" /></a>
-  <a href="https://samstephendev.github.io/Void-Wear/"><img src="assets/projects/voidwear.svg" width="49%" alt="VOIDWEAR — streetwear storefront (HTML, CSS, JS)" /></a>
-  <a href="https://github.com/samstephendev/Obsidian-Web"><img src="assets/projects/obsidian-web.svg" width="49%" alt="Obsidian Web — web development studio site" /></a>
-  <a href="https://github.com/samstephendev/Cyber-Nexus"><img src="assets/projects/cyber-nexus.svg" width="49%" alt="Cyber Nexus '26 — inter-collegiate tech meet site" /></a>
+  <a href="https://github.com/samstephendev/Rival-Society"><img src="assets/projects/rival-society.svg" width="400" alt="Rival Society — streetwear e-commerce (PHP, MySQL, Razorpay)" /></a>
+  <a href="https://heramba-fashion.onrender.com"><img src="assets/projects/heramba.svg" width="400" alt="Heramba Fashion — kidswear e-commerce (PHP 8, MySQL, Docker)" /></a>
+  <a href="https://github.com/samstephendev/Vibhavam"><img src="assets/projects/vaibhavam.svg" width="400" alt="Vaibhavam — event management platform (React, TypeScript)" /></a>
+  <a href="https://samstephendev.github.io/Void-Wear/"><img src="assets/projects/voidwear.svg" width="400" alt="VOIDWEAR — streetwear storefront (HTML, CSS, JS)" /></a>
+  <a href="https://github.com/samstephendev/Obsidian-Web"><img src="assets/projects/obsidian-web.svg" width="400" alt="Obsidian Web — web development studio site" /></a>
+  <a href="https://github.com/samstephendev/Cyber-Nexus"><img src="assets/projects/cyber-nexus.svg" width="400" alt="Cyber Nexus '26 — inter-collegiate tech meet site" /></a>
 </p>
 
 <p align="center"><sub>More work: <a href="https://github.com/samstephendev/Chef-Warriors">The Chef Warriors</a> · <a href="https://github.com/samstephendev/Cafe-sample">The Daily Grind</a> · <a href="https://samstephendev.github.io/Portfolio/">Portfolio</a></sub></p>

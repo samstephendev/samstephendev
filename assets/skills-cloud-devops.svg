@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="152" viewBox="0 0 400 152">
+<style>
+
+  .f { opacity: 0; animation: fade .8s ease-out forwards; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+
+  .gh { font: 600 17px 'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif; fill: #a78bfa; }
+  .ct { font: 14px 'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif; fill: #f4f4f7; }
+</style>
+<g class="f"><rect x=".5" y=".5" width="399" height="151" rx="12" fill="#0b0c10" stroke="#262a36"/>
+<text x="24" y="38" class="gh">Cloud &amp; DevOps</text><rect x="24" y="60" width="47" height="30" rx="15" fill="#11131a" stroke="#262a36"/><text x="48" y="80" text-anchor="middle" class="ct">AWS</text><rect x="79.4" y="60" width="71" height="30" rx="15" fill="#11131a" stroke="#262a36"/><text x="115" y="80" text-anchor="middle" class="ct">Docker</text><rect x="158.2" y="60" width="63" height="30" rx="15" fill="#11131a" stroke="#262a36"/><text x="190" y="80" text-anchor="middle" class="ct">Linux</text><rect x="229.2" y="60" width="55" height="30" rx="15" fill="#11131a" stroke="#262a36"/><text x="257" y="80" text-anchor="middle" class="ct">Bash</text><rect x="292.4" y="60" width="71" height="30" rx="15" fill="#11131a" stroke="#262a36"/><text x="328" y="80" text-anchor="middle" class="ct">Render</text><rect x="24" y="98" width="47" height="30" rx="15" fill="#11131a" stroke="#262a36"/><text x="48" y="118" text-anchor="middle" class="ct">Git</text></g>
+</svg>

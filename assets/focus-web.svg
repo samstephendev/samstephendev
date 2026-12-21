@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="200" viewBox="0 0 264 200">
+<style>
+
+  .f { opacity: 0; animation: fade .8s ease-out forwards; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+
+  .h { font: 600 17px 'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif; fill: #f4f4f7; }
+  .li { font: 14px 'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif; fill: #b8bcc8; }
+</style>
+<g class="f">
+  <rect x=".5" y=".5" width="263" height="199" rx="12" fill="#11131a" stroke="#262a36"/>
+  <rect x="1" y="1" width="262" height="3" rx="1.5" fill="#c4b5fd" fill-opacity=".8"/>
+  <g transform="translate(40 50)"><circle r="18" fill="#c4b5fd" fill-opacity=".12"/><path d="M-6 -8 L-13 0 L-6 8 M6 -8 L13 0 L6 8" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" transform="scale(.8)"/></g>
+  <text x="68" y="56" class="h">Web Engineering</text>
+  <text x="24" y="112" class="li"><tspan fill="#c4b5fd">—</tspan>  PHP &amp; MySQL e-commerce</text><text x="24" y="140" class="li"><tspan fill="#c4b5fd">—</tspan>  React, TypeScript &amp; Tailwind</text><text x="24" y="168" class="li"><tspan fill="#c4b5fd">—</tspan>  Fast, dependency-free sites</text>
+</g>
+</svg>
