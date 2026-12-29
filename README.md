@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://samstephendev.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0b0c10?style=for-the-badge&logo=googlechrome&logoColor=a78bfa" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sam-stephen-262976309/"><img src="https://img.shields.io/badge/LinkedIn-0b0c10?style=for-the-badge&logo=linkedin&logoColor=7dd3fc" alt="LinkedIn" /></a>
-  <a href="mailto:obsidianwebofficial@gmail.com"><img src="https://img.shields.io/badge/Email-0b0c10?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email" /></a>
+  <a href="https://samstephendev.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-09090b?style=for-the-badge&logo=googlechrome&logoColor=5eead4" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sam-stephen-262976309/"><img src="https://img.shields.io/badge/LinkedIn-09090b?style=for-the-badge&logo=linkedin&logoColor=5eead4" alt="LinkedIn" /></a>
+  <a href="mailto:obsidianwebofficial@gmail.com"><img src="https://img.shields.io/badge/Email-09090b?style=for-the-badge&logo=gmail&logoColor=5eead4" alt="Email" /></a>
 </p>
 
 ## About
