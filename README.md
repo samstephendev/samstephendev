@@ -38,9 +38,9 @@ Alongside my studies I build production websites and web applications, from PHP 
 <p align="center">
   <a href="https://github.com/samstephendev/Rival-Society"><img src="assets/projects/rival-society.svg" width="400" alt="Rival Society — streetwear e-commerce (PHP, MySQL, Razorpay)" /></a>
   <a href="https://herbama-fashions.onrender.com/"><img src="assets/projects/heramba.svg" width="400" alt="Heramba Fashion — kidswear e-commerce (PHP 8, MySQL, Docker)" /></a>
-  <a href="https://vibhavam-1.onrender.com/"><img src="assets/projects/vaibhavam.svg" width="400" alt="Vaibhavam — event management platform (React, TypeScript)" /></a>
+  <a href="https://vibhavam-1.onrender.com/"><img src="assets/projects/vaibhavam-v2.svg" width="400" alt="Vaibhavam — event management platform (React, TypeScript)" /></a>
   <a href="https://kothai-pookadai.onrender.com"><img src="assets/projects/kothai-pookadai.svg" width="400" alt="Kothai Pookadai — flower and wedding store (React, TypeScript, Tailwind)" /></a>
-  <a href="https://samstephendev.github.io/Obsidian-Web/"><img src="assets/projects/obsidian-web.svg" width="400" alt="Obsidian Web — web development studio site" /></a>
+  <a href="https://samstephendev.github.io/Obsidian-Web/"><img src="assets/projects/obsidian-web-v2.svg" width="400" alt="Obsidian Web — web development studio site" /></a>
   <a href="https://github.com/samstephendev/Cyber-Nexus"><img src="assets/projects/cyber-nexus.svg" width="400" alt="Cyber Nexus '26 — inter-collegiate tech meet site" /></a>
 </p>
 
