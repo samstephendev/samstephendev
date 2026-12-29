@@ -37,7 +37,7 @@ Alongside my studies I build production websites and web applications, from PHP 
 
 <p align="center">
   <a href="https://github.com/samstephendev/Rival-Society"><img src="assets/projects/rival-society.svg" width="400" alt="Rival Society — streetwear e-commerce (PHP, MySQL, Razorpay)" /></a>
-  <a href="https://heramba-fashion.onrender.com"><img src="assets/projects/heramba.svg" width="400" alt="Heramba Fashion — kidswear e-commerce (PHP 8, MySQL, Docker)" /></a>
+  <a href="https://herbama-fashions.onrender.com/"><img src="assets/projects/heramba.svg" width="400" alt="Heramba Fashion — kidswear e-commerce (PHP 8, MySQL, Docker)" /></a>
   <a href="https://github.com/samstephendev/Vibhavam"><img src="assets/projects/vaibhavam.svg" width="400" alt="Vaibhavam — event management platform (React, TypeScript)" /></a>
   <a href="https://samstephendev.github.io/Void-Wear/"><img src="assets/projects/voidwear.svg" width="400" alt="VOIDWEAR — streetwear storefront (HTML, CSS, JS)" /></a>
   <a href="https://github.com/samstephendev/Obsidian-Web"><img src="assets/projects/obsidian-web.svg" width="400" alt="Obsidian Web — web development studio site" /></a>
